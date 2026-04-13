@@ -1,0 +1,27 @@
+{
+  "name": "fixpilot",
+  "version": "1.0.0",
+  "description": "Autonomous bug monitoring and fixing agent. Scans your Jira/Linear/GitHub Issues board, analyzes root causes with 16 specialized agents, writes TDD tests, implements architect-level fixes, and creates draft PRs. Works with any codebase — Go, Python, TypeScript, Java, Ruby.",
+  "author": {
+    "name": "FixPilot",
+    "url": "https://github.com/APlead/fixpilot"
+  },
+  "repository": "https://github.com/APlead/fixpilot",
+  "homepage": "https://github.com/APlead/fixpilot#readme",
+  "license": "MIT",
+  "keywords": [
+    "fixpilot",
+    "bug-fix",
+    "autonomous-agent",
+    "root-cause-analysis",
+    "tdd",
+    "jira",
+    "linear",
+    "github-issues",
+    "pull-request",
+    "code-review",
+    "compound-engineering",
+    "chief-architect",
+    "agentic"
+  ]
+}

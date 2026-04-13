@@ -1,0 +1,42 @@
+{
+  "$schema": "FixPilot findings output contract",
+  "description": "All agents emit findings in this format. Used by learning engine, notifications, and PR descriptions.",
+  "example": {
+    "issue_key": "SM-3550",
+    "reviewer": "bug-fixer",
+    "confidence": 0.85,
+    "confidence_level": "HIGH",
+    "root_cause": {
+      "category": "security",
+      "summary": "access_token leaked in profileImageUrl",
+      "file": "internal/api/adapters/social_service.go",
+      "line": 59,
+      "evidence": ["git grep found 5 call sites", "CLAUDE.md says security → utility layer"]
+    },
+    "fix": {
+      "approach": "utility",
+      "repo": "social-posts",
+      "files_changed": 7,
+      "lines_changed": 97,
+      "call_sites_found": 5,
+      "call_sites_fixed": 5,
+      "generated_files_avoided": 0,
+      "tests_added": 8
+    },
+    "architect_review": {
+      "right_repo": true,
+      "right_layer": true,
+      "no_generated_files": true,
+      "source_fix_not_patch": true,
+      "simplest_correct": true,
+      "survives_regen": true,
+      "all_occurrences": true
+    },
+    "pr": {
+      "url": "https://github.com/vendasta/social-posts/pull/953",
+      "state": "draft"
+    },
+    "outcome": "merged",
+    "rework_reason": null
+  }
+}

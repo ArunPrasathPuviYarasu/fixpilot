@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.claude/
+fixpilot.yaml
+*.env
+.DS_Store

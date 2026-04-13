@@ -1,0 +1,19 @@
+{
+  "name": "fixpilot",
+  "owner": {
+    "name": "fixpilot"
+  },
+  "plugins": [
+    {
+      "name": "fixpilot",
+      "source": "./",
+      "description": "Autonomous bug monitoring, RCA, TDD fixes, and PR creation across any Jira/Linear/GitHub Issues board",
+      "skills": [
+        "./skills/bug-configure",
+        "./skills/bug-monitor",
+        "./skills/bug-rca",
+        "./skills/bug-fix"
+      ]
+    }
+  ]
+}

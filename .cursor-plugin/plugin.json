@@ -1,0 +1,15 @@
+{
+  "name": "fixpilot",
+  "displayName": "FixPilot — Autonomous Bug Fixing Agent",
+  "version": "1.0.0",
+  "description": "Autonomous bug monitoring and fixing agent with 16 specialized agents. Scans Jira/Linear/GitHub Issues, analyzes root causes, writes TDD tests, implements architect-level fixes, creates draft PRs.",
+  "category": "developer-tools",
+  "tags": ["bug-fix", "autonomous-agent", "rca", "tdd", "jira", "linear", "github", "compound-engineering"],
+  "skills": "./skills/",
+  "author": {
+    "name": "FixPilot",
+    "url": "https://github.com/APlead/fixpilot"
+  },
+  "repository": "https://github.com/APlead/fixpilot",
+  "license": "MIT"
+}
